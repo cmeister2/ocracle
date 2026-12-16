@@ -86,7 +86,7 @@ npm ci
 npm test
 ```
 
-Release tooling needs Node **24.15+**. CI separately checks stable, MSRV and coverage, and tests release-note rendering through semantic-release's actual dependency graph. The checked-in crate and lockfile version remains `0.0.0`; `scripts/prepare-release.mjs` injects matching release versions. Plain SemVer tags and Conventional Commits drive GitHub/crates.io releases on main/master pushes. Set the repository's `CARGO_REGISTRY_TOKEN` secret before publishing. `feat:` triggers a minor release, `fix:`/`perf:` a patch, and a `BREAKING CHANGE:` footer a major release.
+Release tooling needs Node **26.13.0+**. CI separately checks stable, MSRV and coverage, and tests release-note rendering through semantic-release's actual dependency graph. The checked-in crate and lockfile version remains `0.0.0`; `scripts/prepare-release.mjs` injects matching release versions. Plain SemVer tags and Conventional Commits drive GitHub/crates.io releases on main/master pushes. Set the repository's `CARGO_REGISTRY_TOKEN` secret before publishing. `feat:` triggers a minor release, `fix:`/`perf:` a patch, and a `BREAKING CHANGE:` footer a major release.
 
 Submit changes through pull requests; `main` requires the aggregate **Success** check. It passes only when every required CI job succeeds, and also gates release publication. Pull requests can be stacked against an earlier branch and retargeted after its parent merges.
 
