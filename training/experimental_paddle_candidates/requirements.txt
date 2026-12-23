@@ -1,5 +1,5 @@
 numpy==2.5.5
-onnx==1.23.2
+onnx==1.24.0
 onnxruntime==1.32.0
 opencv-python-headless==5.1.0.95
-PyYAML==6.0.4
+PyYAML==6.0.5
